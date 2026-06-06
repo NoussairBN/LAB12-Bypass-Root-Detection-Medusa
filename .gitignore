@@ -1,0 +1,18 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+
+# Python local artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large Android build artifacts
+*.apk
+*.apks
+*.aab
+
